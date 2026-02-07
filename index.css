@@ -1,0 +1,63 @@
+*{
+    margin-bottom: 30px;
+    padding:2px;
+    
+}
+
+.headline {
+  text-align: center;
+  padding: 5px;
+  border: 1px solid black;
+  border-radius: 50px;
+  
+  
+}
+.button{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    
+}
+.stats{
+    border: 1px solid black;
+    display: flex;
+    padding:3px;
+    justify-content: center;
+    gap:10px;
+
+} 
+.stories{ 
+    display:flex;
+  
+  
+  
+}
+.success{
+    text-align: center;
+    padding: 0px;
+    
+}
+.card {
+  flex: 1;             /* equal width cards */
+  background: #ccebf3;
+  border:1px solid black;
+  border-radius: 10px;
+  margin-right: 5px;
+  text-align: center;
+}
+
+.testimonials{
+    display: flex;
+    
+}
+h4,h1{
+    text-align: center;
+    text-decoration:underline;
+}
+.contactinfo{
+  text-align: center;
+}
+    
+.form{
+    border: 1px solid black;
+}
